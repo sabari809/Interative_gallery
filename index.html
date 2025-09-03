@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="asserts/styles/index.css">
+    <link rel="shortcut icon" href="asserts/images/icons8-heart-50 (1).png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+        
+            <h2>Gallery</h2>
+            <div class="navlinks">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Gallery</a></li>
+                    <li><a href="">Upload</a></li>
+                    <li><a href="">About</a></li>
+                </ul>
+            </div>
+            <button id="reset">Reset Items</button>
+        </nav>
+    </header>
+    
+    <main class="wrap" id="top">
+        <div class="left">
+            <section id="gallery" class="panel">
+                <div class="memo">Memories</div>
+                <div class="carousel" id="carousel" aria-label="Featured media Carousel">
+                    <div class="carousel-track" id="track">
+                        <div class="slide">
+                            <img src="asserts/images/demo.jpg" alt="memories-1" class="cImage">
+                        </div>
+                        <div class="slide">
+                            <img src="asserts/images/demo.jpg" alt="memories-2">
+                        </div>
+                        <div class="slide">
+                            <img src="asserts/images/demo.jpg" alt="memories-3">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="category">
+                <button>All</button>
+                <button>Today</button>
+                <button>This Week</button>
+                <button>This Month</button>
+            </div>
+            
+            <div class="cards-wrapper">
+                
+                <div class="cards-track">
+                    <div class="cards-page">
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cards-page">
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <img src="asserts/images/demo.jpg" alt="" class="image-card">
+                            <div class="like">
+                                <i class="fa-solid fa-heart likebtn" id="likebtn"></i>
+                                <i class="fa-solid fa-arrow-up-from-bracket like"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="right">
+            <aside class="panel" id="uplod">
+                <div class="hd">Upload Media</div>
+                <form action="" class="upload" id="uploadForm">
+                    <div class="drop" id="drop">
+                        <div class="mute ">Drag & Drop an immage here or click to choose</div>
+                        <input type="file" id="file" accept="image/*,video/*" hidden>
+                    </div>
+                    <div class="row">
+                        <input type="text" id="title" placeholder="Title (required)" required>
+                        <input type="email" id="email" placeholder="Your Email (optional)">
+                    </div>
+                    <textarea name="" id="description" class="description" placeholder="Description (optional)"></textarea>
+                    <div class="actions">
+                        <span>Only images are persisted to localStorage.</span>
+                        <div class="submit-btn">
+                            <button type="button" class="btn" id="pickBtn">Choose File</button>
+                            <button type="button" class="btn upload">Upload</button>
+                        </div>
+                    </div>
+                </form>
+                <div class="note">
+                    <p class="tiny">
+                        Tip: New uploads get a highlight glow and **appear instantly** in "All" and the correct time category.
+                    </p>
+                </div>
+            </aside>
+        </div>
+    </main>
+    
+    <Footer class="panel footer" id="about">
+        <div class="hd">About</div>
+        <div class="copyrights">
+            <div class="mute">A tiny gallery demo with smooth UX, glassmorphism, and localStorage.</div>
+            <div class="mute">&COPY; By Sabari</div>
+        </div>
+    </Footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
